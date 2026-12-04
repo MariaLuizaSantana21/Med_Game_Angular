@@ -13,10 +13,6 @@ import { FormsModule } from '@angular/forms';
 export class NovaPergunta {
   quiz = inject(QuizService);
 
-
-
-  
-
   novaPergunta = signal({
     id: 0, 
     pergunta: '', 
@@ -28,6 +24,7 @@ export class NovaPergunta {
     explicacao: '' 
   });
   meuForm = form(this.novaPergunta);
+  
 
   salvarPergunta(){
     const dadosDigitados = this.novaPergunta();
