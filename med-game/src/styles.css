@@ -8,9 +8,9 @@
     font-size: 20px;
     justify-content: space-between;
     align-items: center;
-    padding: 10px 20px;
-    background-color: rgb(60, 109, 109);
-    color: aliceblue;
+    padding: 20px 30px;
+    background-color: rgb(231, 236, 236);
+    color: rgb(16, 82, 92);
     box-shadow: 0 4px 7px -3px rgb(168, 185, 185);
 
 }
@@ -20,7 +20,7 @@
 }
 .link{
     text-decoration: none;
-    color: aliceblue;
+    color: rgb(17, 117, 124);
 }
 .link:hover{
     color: rgb(117, 159, 196);
