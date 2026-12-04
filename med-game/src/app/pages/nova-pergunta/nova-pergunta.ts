@@ -13,16 +13,40 @@ import { FormsModule } from '@angular/forms';
 export class NovaPergunta {
   quiz = inject(QuizService);
 
+
+
   
 
-  novaPergunta = signal<Pergunta>({
+  novaPergunta = signal({
     id: 0, 
     pergunta: '', 
-    alternativas:[], 
+    alternativaA: '', 
+    alternativaB: '',
+    alternativaC: '',
+    alternativaD: '',
     resposta: 0, 
     explicacao: '' 
   });
   meuForm = form(this.novaPergunta);
+
+  salvarPergunta(){
+    const dadosDigitados = this.novaPergunta();
+
+    const perguntaCadastrada: Pergunta ={
+      id: dadosDigitados.id,
+      pergunta: dadosDigitados.pergunta,
+      alternativas: [
+        dadosDigitados.alternativaA,
+        dadosDigitados.alternativaB,
+        dadosDigitados.alternativaC,
+        dadosDigitados.alternativaD
+      ],
+      resposta: dadosDigitados.resposta,
+      explicacao: dadosDigitados.explicacao
+    }
+
+    this.quiz.adcionarPergunta(perguntaCadastrada);
+  }
 
 
 }

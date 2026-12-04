@@ -37,4 +37,8 @@ export class QuizService {
         }
 
     }
+
+    adcionarPergunta(perguntaNova: Pergunta){
+        this.perguntas.update(listaPerguntas =>[...listaPerguntas, perguntaNova])
+    }
 }
