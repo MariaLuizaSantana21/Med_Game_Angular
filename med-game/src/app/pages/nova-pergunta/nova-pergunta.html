@@ -3,40 +3,41 @@
 </div>
 <div class="nova-pergunta">
     <label class="cadastro">
-        id
+        <p></p>Id
         <input type="number" [formField]="meuForm.id" class="campo" />
     </label>
     <label class="cadastro">
-        pergunta
+        <p>Pergunta:</p>
         <input type="pergunta" [formField]="meuForm.pergunta" class="campo" />
     </label>
     <label class="cadastro">
-        alternativa A
+        <p>Alternativa A:</p>
         <input type="alternativas" [formField]="meuForm.alternativaA" class="campo" />
     </label>
     <label class="cadastro">
-        alternativa B
+        <p>Alternativa B:</p>
         <input type="alternativas" [formField]="meuForm.alternativaB" class="campo" />
     </label>
     <label class="cadastro">
-        alternativa C
+        <p>Alternativa C:</p>
         <input type="alternativas" [formField]="meuForm.alternativaC" class="campo" />
     </label>
     <label class="cadastro">
-        alternativa D
+        <p>Alternativa D:</p>
         <input type="alternativas" [formField]="meuForm.alternativaD" class="campo" />
     </label>
     <label class="cadastro">
-        resposta
+        <p>Resposta:</p>
         <input type="number" [formField]="meuForm.resposta" class="campo" />
     </label>
     <label>
-        explicação
+        <p>Explicação:</p>
         <input type="explicacao" [formField]="meuForm.explicacao" class="campo" />
     </label>
-
-    <button class="botao" type ="button" (click)= "salvarPergunta()">
-        Cadastrar nova pergunta
-    </button>
-
+    <div class="botao-nova">
+        <button class="botao" type ="button" (click)= "salvarPergunta()">
+            Cadastrar nova pergunta
+        </button>
+    </div>
 </div>
+

@@ -5,11 +5,11 @@
 
 .barra-de-navegacao{
     display: flex;
-    font-size: 20px;
+    font-size: 25px;
     justify-content: space-between;
     align-items: center;
     padding: 20px 30px;
-    background-color: rgb(231, 236, 236);
+    background-color: rgb(255, 255, 255);
     color: rgb(16, 82, 92);
     box-shadow: 0 4px 7px -3px rgb(168, 185, 185);
 
@@ -24,6 +24,10 @@
 }
 .link:hover{
     color: rgb(117, 159, 196);
+}
+
+.logo{
+    font-family:Georgia, 'Times New Roman', Times, serif;
 }
 
 
@@ -50,6 +54,11 @@
     display: block;
 }
 
+.texto{
+    font-size: 25px;
+    color: rgb(73, 73, 73);
+}
+
 
 
 /* --------------Quiz------------------*/
@@ -67,7 +76,7 @@
     align-items: center;
     font-size: 25px;
     padding: 10px 20px;
-    background-color: rgb(194, 217, 236);
+    background-color: rgb(194, 224, 236);
     color: rgb(43, 45, 46);
     padding: 30px 40px;
     border-radius: 10px;
@@ -82,7 +91,7 @@
 .pontos{
     font-size: 25px;
     padding: 10px 20px;
-    background-color: rgb(201, 212, 221);
+    background-color: rgb(195, 216, 228);
     color: rgb(43, 45, 46);
     text-align: center;
 }
@@ -99,7 +108,8 @@
 
 .botao{
     font-size: 25px;
-    background-color: rgb(50, 143, 143);
+    background-color: rgb(50, 129, 143);
+    padding: 10px 20px;
    
     border-radius: 8px;
     color: aliceblue;
@@ -129,8 +139,18 @@
     justify-content: space-between;
     justify-content: space-around;
     font-size: 25px;
-    background-color: rgb(218, 221, 224);
+    background-color: rgb(183, 218, 228);
     color: rgb(43, 45, 46);
-    padding: 30px 40px;
+    padding: 2% 32%;
     border-radius: 10px;
+}
+
+.botao-nova{
+    padding: 30px 40px;
+    text-align: center;
+}
+
+.campo{
+    width: 100%;
+    height: 30px;
 }
